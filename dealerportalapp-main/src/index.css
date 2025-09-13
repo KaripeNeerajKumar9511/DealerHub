@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dealer Portal Design System - Professional B2B Interface */
+
+@layer base {
+  :root {
+    /* Professional B2B Color Palette */
+    --background: 248 250 252;
+    --foreground: 203 28% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 203 28% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 203 28% 12%;
+
+    /* Primary - Professional Blue */
+    --primary: 213 94% 32%;
+    --primary-light: 213 85% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Elegant Gray */
+    --secondary: 210 11% 94%;
+    --secondary-foreground: 203 28% 12%;
+
+    --muted: 210 11% 94%;
+    --muted-foreground: 215 15% 45%;
+
+    --accent: 213 94% 32%;
+    --accent-light: 213 85% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Status Colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 200 95% 55%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 213 94% 32%;
+
+    --radius: 0.5rem;
+
+    /* Business Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(213, 94%, 32%), hsl(213, 85%, 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(210, 11%, 94%), hsl(210, 11%, 90%));
+    --gradient-success: linear-gradient(135deg, hsl(142, 76%, 36%), hsl(142, 70%, 45%));
+    --gradient-hero: linear-gradient(135deg, hsl(213, 94%, 32%) 0%, hsl(213, 85%, 45%) 50%, hsl(220, 70%, 55%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.06);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -2px hsl(0 0% 0% / 0.05);
+    --shadow-card: 0 4px 6px -1px hsl(213 94% 32% / 0.1), 0 2px 4px -1px hsl(213 94% 32% / 0.06);
+
+    /* Animation */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Sidebar */
+    --sidebar-background: 213 94% 32%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 213 85% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 85% 38%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 213 85% 28%;
+    --sidebar-ring: 213 85% 45%;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 213 31% 91%;
+
+    --card: 224 71% 4%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 213 31% 91%;
+
+    --primary: 213 94% 68%;
+    --primary-light: 213 85% 75%;
+    --primary-foreground: 222 47% 11%;
+
+    --secondary: 215 28% 17%;
+    --secondary-foreground: 213 31% 91%;
+
+    --muted: 215 28% 17%;
+    --muted-foreground: 217 11% 65%;
+
+    --accent: 213 94% 68%;
+    --accent-light: 213 85% 75%;
+    --accent-foreground: 222 47% 11%;
+
+    --border: 215 28% 17%;
+    --input: 215 28% 17%;
+    --ring: 213 94% 68%;
+
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 213 31% 91%;
+    --sidebar-primary: 213 94% 68%;
+    --sidebar-primary-foreground: 222 47% 11%;
+    --sidebar-accent: 215 28% 17%;
+    --sidebar-accent-foreground: 213 31% 91%;
+    --sidebar-border: 215 28% 17%;
+    --sidebar-ring: 213 94% 68%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
